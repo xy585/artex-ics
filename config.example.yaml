@@ -1,0 +1,13 @@
+# Copy to config.yaml (or let scripts/ics/setup.ps1 generate it).
+# Environment variables override these values:
+#   ARTEX_PG_DSN, or ARTEX_PG_HOST/PORT/USER/PASSWORD/DBNAME/SSLMODE.
+database:
+  host: 127.0.0.1
+  port: 5432
+  user: artex
+  password: change-me
+  dbname: artex
+  sslmode: disable
+
+# Optional: override the shipped skills directory.
+# skill_dir: C:\ARTEX\skills
